@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Press+Start+2P&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/SEE1fBbeJtxz.css" data-precedence="next">
+  <link rel="stylesheet" href="css/PwChYiAzTdNy.css" data-precedence="next">
+  <link rel="stylesheet" href="css/fix.css">
+  <meta name="next-size-adjust" content="">
+  <meta name="theme-color" content="#4f772d">
+  <title>Craft Dungeons Dimensions — RPG Adventure Mod for Minecraft</title>
+  <meta name="description"
+    content="Mine Dungeon Craft Dimensions introduces a world full of mystery, magic and danger. Ancient portals connect forgotten realms and lead to challenging dungeons.">
+  <meta name="author" content="Mine Dungeon Craft Team">
+  <meta name="generator" content="v0.app">
+  <meta name="keywords" content="minecraft,mod,fabric,fabric api,rpg,dimensions,Mine Dungeon Craft,magic,dungeons,adventure">
+  <meta name="creator" content="Mine Dungeon Craft">
+  <meta name="publisher" content="Mine Dungeon Craft">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Mine Dungeon Craft Dimensions — RPG Adventure Mod for Minecraft">
+  <meta property="og:description"
+    content="Explore a world full of mystery, magic and danger. Ancient portals connect forgotten realms and lead to challenging dungeons. Download now for Fabric 1.21.11!">
+  <meta property="og:site_name" content="Mine Dungeon Craft Dimensions">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="images/lkmWbRwjeBZI.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mine Dungeon Craft Dimensions - A Minecraft Modpack">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mine Dungeon Craft Dimensions — RPG Adventure Mod for Minecraft">
+  <meta name="twitter:description"
+    content="Explore a world full of mystery, magic and danger. Ancient portals connect forgotten realms and lead to challenging dungeons.">
+  <meta name="twitter:image" content="images/lkmWbRwjeBZI.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/favicon.png">
+
+  <style>
+    /* Download options + CurseForge guide */
+    .download-options {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .download-option {
+      min-height: 50px;
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 18px;
+      border-radius: 2px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 400;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform .18s ease, filter .18s ease, box-shadow .18s ease, background .18s ease;
+    }
+
+    .download-option:hover {
+      transform: translateY(-1px);
+    }
+
+    .download-option:active {
+      transform: translateY(1px);
+    }
+
+    .download-option.java {
+      color: #fff;
+      background: #5aaa32;
+      border: 1px solid #75c54d;
+      box-shadow: inset 0 -4px 0 rgba(20, 70, 15, .45), 0 0 18px rgba(78, 180, 48, .18);
+    }
+
+    .download-option.java:hover {
+      background: #64b83a;
+      box-shadow: inset 0 -4px 0 rgba(20, 70, 15, .45), 0 0 24px rgba(78, 180, 48, .3);
+    }
+
+    .download-option.curseforge {
+      color: #fff;
+      background: #e95b25;
+      border: 1px solid #f27643;
+      box-shadow: inset 0 -4px 0 rgba(120, 42, 10, .45), 0 0 18px rgba(233, 91, 37, .15);
+    }
+
+    .download-option.curseforge:hover {
+      background: #f0642a;
+      box-shadow: inset 0 -4px 0 rgba(120, 42, 10, .45), 0 0 24px rgba(233, 91, 37, .28);
+    }
+
+    .curseforge-help-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      margin-top: 12px;
+      min-height: 36px;
+      padding: 8px 18px;
+      border: 1px solid rgba(90, 170, 50, .6);
+      border-radius: 5px;
+      background: rgba(15, 35, 18, .42);
+      color: #d9dfd5;
+      font-size: 12px;
+      cursor: pointer;
+      transition: background .18s ease, border-color .18s ease, color .18s ease, box-shadow .18s ease;
+    }
+
+    .curseforge-help-btn:hover {
+      color: #fff;
+      background: rgba(59, 133, 38, .18);
+      border-color: #62a83e;
+      box-shadow: 0 0 16px rgba(59, 133, 38, .16);
+    }
+
+    .curseforge-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: rgba(4, 7, 9, .78);
+      backdrop-filter: blur(5px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity .2s ease, visibility .2s ease;
+    }
+
+    .curseforge-modal.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .curseforge-modal-card {
+      width: min(520px, 100%);
+      max-height: min(720px, calc(100vh - 40px));
+      overflow-y: auto;
+      padding: 18px;
+      border: 1px solid rgba(90, 170, 50, .5);
+      border-radius: 7px;
+      background: linear-gradient(180deg, rgba(12, 20, 18, .98), rgba(10, 11, 18, .99));
+      box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 28px rgba(59, 133, 38, .12);
+      transform: translateY(10px) scale(.98);
+      transition: transform .2s ease;
+    }
+
+    .curseforge-modal.is-open .curseforge-modal-card {
+      transform: translateY(0) scale(1);
+    }
+
+    .curseforge-modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .curseforge-modal-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .curseforge-modal-title-icon {
+      width: 28px;
+      height: 28px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 28px;
+      border-radius: 7px;
+      color: #ef642c;
+      background: rgba(233, 91, 37, .12);
+    }
+
+    .curseforge-modal-kicker {
+      margin: 0 0 2px;
+      color: #e9652e;
+      font-size: 9px;
+      line-height: 1;
+      font-weight: 600;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+
+    .curseforge-modal-heading {
+      margin: 0;
+      color: #f1f0eb;
+      font-family: 'Press Start 2P', monospace;
+      font-size: 13px;
+      line-height: 1.35;
+      text-transform: uppercase;
+    }
+
+    .curseforge-modal-close {
+      width: 32px;
+      height: 32px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 32px;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 7px;
+      background: rgba(255,255,255,.04);
+      color: #a8aaa8;
+      cursor: pointer;
+      font-size: 20px;
+      line-height: 1;
+      transition: background .18s ease, color .18s ease;
+    }
+
+    .curseforge-modal-close:hover {
+      color: #fff;
+      background: rgba(255,255,255,.08);
+    }
+
+    .curseforge-step {
+      display: grid;
+      grid-template-columns: 30px 1fr;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,.07);
+    }
+
+    .curseforge-step:last-of-type {
+      border-bottom: 0;
+    }
+
+    .curseforge-step-number {
+      width: 30px;
+      height: 30px;
+      display: grid;
+      place-items: center;
+      border-radius: 8px;
+      background: #ef5b25;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .curseforge-step h4 {
+      margin: 0;
+      color: #ececea;
+      font-size: 13px;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+
+    .curseforge-step p {
+      margin: 3px 0 0;
+      color: #777b7b;
+      font-size: 11px;
+      line-height: 1.45;
+    }
+
+    .curseforge-step strong {
+      color: #9b9d9c;
+      font-weight: 600;
+    }
+
+    .curseforge-step .accent {
+      color: #e9652e;
+    }
+
+    .curseforge-step code {
+      padding: 1px 4px;
+      border-radius: 3px;
+      background: rgba(255,255,255,.05);
+      color: #777b7b;
+      font-family: monospace;
+    }
+
+    .curseforge-modal-actions {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .curseforge-discord-btn, .curseforge-close-btn {
+      width: 100%;
+      min-height: 36px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      transition: filter .18s ease, background .18s ease, border-color .18s ease;
+    }
+
+    .curseforge-discord-btn {
+      border: 1px solid rgba(82, 91, 177, .7);
+      background: rgba(40, 43, 100, .28);
+      color: #c7c9e8;
+    }
+
+    .curseforge-discord-btn:hover {
+      filter: brightness(1.18);
+    }
+
+    .curseforge-close-btn {
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      color: #b7b7b8;
+    }
+
+    .curseforge-close-btn:hover {
+      background: rgba(255,255,255,.08);
+      color: #fff;
+    }
+
+    @media (max-width: 640px) {
+      .download-options {
+        grid-template-columns: 1fr;
+      }
+
+      .curseforge-modal {
+        padding: 14px;
+      }
+
+      .curseforge-modal-card {
+        max-height: calc(100vh - 28px);
+        padding: 15px;
+      }
+
+      .curseforge-modal-heading {
+        font-size: 10px;
+      }
+    }
+
+    body.curseforge-modal-open {
+      overflow: hidden;
+    }
+  </style>
+
+</head>
+
+<body
+  class="minecraft_1776b7e-module__8gvL1q__variable poppins_c2999306-module__eS-Bzq__variable font-sans antialiased bg-background">
+  <svg class="absolute w-0 h-0" aria-hidden="true">
+    <defs>
+      <linearGradient id="waveGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#0d1619"/>
+        <stop offset="35%" stop-color="#0a1412"/>
+        <stop offset="70%" stop-color="#0d1619"/>
+        <stop offset="100%" stop-color="#080c10"/>
+      </linearGradient>
+      <linearGradient id="waveGradientAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0a1015"/>
+        <stop offset="50%" stop-color="#0a1412"/>
+        <stop offset="100%" stop-color="#070b0f"/>
+      </linearGradient>
+    </defs>
+  </svg>
+  <div id="loader" class="loader-overlay loader-bg fixed inset-0 z-[100] flex flex-col items-center justify-center">
+    <div id="particles-container" class="absolute inset-0 overflow-hidden pointer-events-none z-0"></div>
+    <div class="relative z-10 flex flex-col items-center">
+      <img alt="Craft Dungeons" class="h-16 w-auto -mt-12 mb-6 drop-shadow-[0_0_20px_rgba(59,133,38,0.3)]" src="images/U7JgMY6HyolZ.png" />
+      <div class="w-64">
+        <div class="relative h-6 overflow-hidden rounded-sm border-2 border-[#1a1a1a] bg-[#2d2d2d]">
+          <div class="absolute inset-0 border border-[#3d3d3d] rounded-sm pointer-events-none"></div>
+          <div id="loader-bar" class="absolute left-0 top-0 bottom-0 bg-primary transition-all duration-100 ease-out flex overflow-hidden rounded-sm" style="width: 0%">
+            <div id="loader-segments" class="flex h-full flex-1 min-w-0"></div>
+          </div>
+        </div>
+        <p id="loader-text" class="mt-4 text-center font-minecraft-loader uppercase">Loading assets...</p>
+      </div>
+    </div>
+  </div>
+  <header class="fixed top-0 left-0 right-0 z-50" style="opacity:0;transform:translateY(-100px)">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+      <div tabindex="0"><a class="flex items-center" href="#"><img alt="Craft Dungeons" width="150" height="40"
+            decoding="async" data-nimg="1" class="h-10 w-auto" style="color:transparent" src="images/U7JgMY6HyolZ.png"></a>
+      </div>
+      <nav id="main-nav" class="hidden items-center gap-8 md:flex">
+        <div style="opacity:0;transform:translateY(-20px)"><a
+            class="relative text-sm font-normal text-muted-foreground transition-colors hover:text-primary"
+            href="#features">Features</a></div>
+        <div style="opacity:0;transform:translateY(-20px)"><a
+            class="relative text-sm font-normal text-muted-foreground transition-colors hover:text-primary"
+            href="#about">About</a></div>
+        <div style="opacity:0;transform:translateY(-20px)"><a
+            class="relative text-sm font-normal text-muted-foreground transition-colors hover:text-primary"
+            href="#update">Updates</a></div>
+        <div tabindex="0" style="opacity:0;transform:translateY(-20px)"><a
+            class="cursor-pointer inline-flex items-center justify-center rounded-sm bg-primary px-5 py-2.5 text-sm font-normal text-primary-foreground transition-colors hover:bg-primary/90"
+            href="#download">Download Mod</a></div>
+      </nav><button id="menu-toggle" class="text-foreground md:hidden cursor-pointer" aria-label="Open menu"
+        tabindex="0">
+        <div style="opacity:0;transform:rotate(90deg)"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" class="lucide lucide-menu size-6" aria-hidden="true">
+            <path d="M4 5h16"></path>
+            <path d="M4 12h16"></path>
+            <path d="M4 19h16"></path>
+          </svg></div>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="relative flex min-h-screen items-center justify-center overflow-hidden">
+      <div class="absolute inset-0" style="transform:none"><img
+          alt="Mine Dungeon Craft Dimensions - mystic dimension landscape" decoding="async" data-nimg="fill"
+          class="object-cover scale-110"
+          style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
+          src="images/hero-dimension.jpg"></div>
+      <div class="absolute inset-0 bg-background/70"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/50"></div>
+      <div class="pointer-events-none absolute inset-0 overflow-hidden"></div>
+      <div class="pointer-events-none absolute inset-0 overflow-hidden">
+        <div class="absolute -top-40 -left-40 size-80 rounded-full bg-primary/10 blur-3xl"></div>
+        <div class="absolute -bottom-40 -right-40 size-80 rounded-full bg-primary/10 blur-3xl"></div>
+        <div
+          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 size-96 rounded-full bg-primary/5 blur-3xl">
+        </div>
+      </div>
+      <div class="relative z-10 mx-auto max-w-6xl px-6 pt-20" style="opacity:1;transform:none">
+        <div class="grid gap-8 lg:grid-cols-2 lg:items-start lg:gap-12">
+          <div class="text-center lg:text-left">
+            <div
+              class="mb-6 inline-flex items-center gap-2 rounded-sm border border-primary/30 bg-primary/10 px-4 py-1.5"
+              style="opacity:0;transform:translateY(20px)"><span
+                class="size-2 animate-pulse rounded-full bg-primary"></span><span
+                class="text-xs font-normal uppercase tracking-widest text-primary">Official beta · Fabric · Minecraft
+                1.21.11</span></div>
+            <h1
+              class="font-minecraft text-balance text-3xl font-normal uppercase leading-tight tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl"
+              style="opacity:0;transform:translateY(30px)">Craft Dungeons<span class="block text-primary"
+                style="opacity:0;transform:translateX(-20px)">Dimensions</span></h1>
+            <p class="mx-auto mt-6 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground lg:mx-0 md:text-lg"
+              style="opacity:0;transform:translateY(20px)">An RPG dimension mod that transforms your Minecraft
+              experience. Enter handcrafted realms, conquer dangerous dungeons, face memorable bosses and build your
+              legend through powerful gear and meaningful exploration.</p>
+            <div class="mt-8 flex flex-col items-center gap-4 sm:flex-row lg:justify-start"
+              style="opacity:0;transform:translateY(20px)">
+              <div tabindex="0"><a
+                  class="cursor-pointer inline-flex items-center justify-center rounded-sm bg-primary px-8 py-3.5 text-sm font-normal uppercase tracking-wide text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-[0_0_24px_rgba(59,133,38,0.3)]"
+                  href="#download">Download Now</a></div>
+              <div tabindex="0"><a
+                  class="cursor-pointer inline-flex items-center justify-center rounded-sm border border-border bg-secondary/50 px-8 py-3.5 text-sm font-normal uppercase tracking-wide text-secondary-foreground transition-colors hover:bg-secondary"
+                  href="#features">Explore Features</a></div>
+            </div>
+            <div
+              class="mt-6 flex flex-wrap items-center justify-center gap-4 text-xs text-muted-foreground lg:justify-start"
+              style="opacity:0"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg"
+                  width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-dungeonsles size-3.5 text-primary"
+                  aria-hidden="true">
+                  <path
+                    d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z">
+                  </path>
+                  <path d="M20 2v4"></path>
+                  <path d="M22 4h-4"></path>
+                  <circle cx="4" cy="20" r="2"></circle>
+                </svg>Fabric Loader</span><span class="text-border">|</span><span>Singleplayer & Multiplayer</span><span
+                class="text-border">|</span><span>Built for Fabric</span></div>
+          </div>
+          <div class="mx-auto grid w-full max-w-md grid-cols-2 gap-4 lg:max-w-none">
+            <div class="rounded-sm border border-border/50 bg-card/80 p-5 backdrop-blur-sm transition-colors"
+              style="opacity:0;transform:translateY(30px) scale(0.95)">
+              <div class="flex size-10 items-center justify-center rounded-sm bg-primary/10"><svg
+                  xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-castle size-5 text-primary" aria-hidden="true">
+                  <path d="M10 5V3"></path>
+                  <path d="M14 5V3"></path>
+                  <path d="M15 21v-3a3 3 0 0 0-6 0v3"></path>
+                  <path d="M18 3v8"></path>
+                  <path d="M18 5H6"></path>
+                  <path d="M22 11H2"></path>
+                  <path d="M22 9v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9"></path>
+                  <path d="M6 3v8"></path>
+                </svg></div>
+              <div class="mt-3 text-2xl text-foreground">12</div>
+              <div class="text-xs text-muted-foreground">Unique Dungeons</div>
+              <p class="mt-2 text-xs text-muted-foreground/70">Each with exclusive mechanics, traps and epic boss fights
+              </p>
+            </div>
+            <div class="rounded-sm border border-border/50 bg-card/80 p-5 backdrop-blur-sm transition-colors"
+              style="opacity:0;transform:translateY(30px) scale(0.95)">
+              <div class="flex size-10 items-center justify-center rounded-sm bg-primary/10"><svg
+                  xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-sword size-5 text-primary" aria-hidden="true">
+                  <path d="m11 19-6-6"></path>
+                  <path d="m5 21-2-2"></path>
+                  <path d="m8 16-4 4"></path>
+                  <path d="M9.5 17.5 21 6V3h-3L6.5 14.5"></path>
+                </svg></div>
+              <div class="mt-3 text-2xl text-foreground">50+</div>
+              <div class="text-xs text-muted-foreground">New Creatures</div>
+              <p class="mt-2 text-xs text-muted-foreground/70">From passive mobs to fearsome bosses with unique
+                abilities</p>
+            </div>
+            <div class="rounded-sm border border-border/50 bg-card/80 p-5 backdrop-blur-sm transition-colors"
+              style="opacity:0;transform:translateY(30px) scale(0.95)">
+              <div class="flex size-10 items-center justify-center rounded-sm bg-primary/10"><svg
+                  xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-gem size-5 text-primary" aria-hidden="true">
+                  <path d="M10.5 3 8 9l4 13 4-13-2.5-6"></path>
+                  <path
+                    d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z">
+                  </path>
+                  <path d="M2 9h20"></path>
+                </svg></div>
+              <div class="mt-3 text-2xl text-foreground">100+</div>
+              <div class="text-xs text-muted-foreground">Exclusive Items</div>
+              <p class="mt-2 text-xs text-muted-foreground/70">Weapons, armor, tools and magical artifacts</p>
+            </div>
+            <div class="rounded-sm border border-border/50 bg-card/80 p-5 backdrop-blur-sm transition-colors"
+              style="opacity:0;transform:translateY(30px) scale(0.95)">
+              <div class="flex size-10 items-center justify-center rounded-sm bg-primary/10"><svg
+                  xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-dungeonsles size-5 text-primary" aria-hidden="true">
+                  <path
+                    d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z">
+                  </path>
+                  <path d="M20 2v4"></path>
+                  <path d="M22 4h-4"></path>
+                  <circle cx="4" cy="20" r="2"></circle>
+                </svg></div>
+              <div class="mt-3 text-2xl text-foreground">3</div>
+              <div class="text-xs text-muted-foreground">New Dimensions</div>
+              <p class="mt-2 text-xs text-muted-foreground/70">Vast worlds with unique biomes and hidden secrets</p>
+            </div>
+          </div>
+        </div>
+      </div><a
+        class="absolute bottom-8 left-1/2 z-10 -translate-x-1/2 animate-bounce text-muted-foreground transition-colors hover:text-primary"
+        aria-label="Scroll down" href="#about"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" class="lucide lucide-chevron-down size-8" aria-hidden="true">
+          <path d="m6 9 6 6 6-6"></path>
+        </svg></a>
+      <div class="absolute left-0 right-0 w-full overflow-hidden leading-none bottom-0 wave-animated"><svg
+          class="relative block w-full h-[60px] md:h-[80px] wave-fill"
+          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path
+            d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+            opacity=".25"></path>
+          <path
+            d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+            opacity=".5"></path>
+          <path
+            d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z">
+          </path>
+        </svg></div>
+    </section>
+    <section id="about" class="relative overflow-hidden py-24 pb-32 md:py-32 md:pb-40">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+          <div style="opacity:0;transform:translateX(-50px)"><span
+              class="text-xs font-normal uppercase tracking-widest text-primary"
+              style="opacity:0;transform:translateY(10px)">About the Mod</span>
+            <h2
+              class="font-minecraft mt-3 text-balance text-3xl font-normal uppercase tracking-tight text-foreground md:text-5xl"
+              style="opacity:0;transform:translateY(20px)">Beyond the Portal</h2>
+            <div class="mt-6 space-y-4 text-muted-foreground" style="opacity:0;transform:translateY(20px)">
+              <p class="leading-relaxed">Craft Dungeons Studios creates focused Minecraft experiences where atmosphere,
+                exploration and progression work together. Dimensions is our fantasy RPG adventure for Fabric.</p>
+              <p class="leading-relaxed">Beyond the portal, players will find unique creatures, immersive structures and
+                powerful loot designed to take exploration and combat to a new level. Each journey into this dimension
+                offers new discoveries, intense battles and valuable treasures for those who dare to explore the
+                unknown.</p>
+            </div>
+            <div class="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3">
+              <div class="rounded-sm border border-border bg-card p-4 transition-colors"
+                style="opacity:0;transform:translateY(20px) scale(0.95)">
+                <div class="text-2xl font-normal text-primary" style="transform:scale(0)">50+</div>
+                <div class="mt-1 text-xs font-normal text-muted-foreground">New Creatures</div>
+              </div>
+              <div class="rounded-sm border border-border bg-card p-4 transition-colors"
+                style="opacity:0;transform:translateY(20px) scale(0.95)">
+                <div class="text-2xl font-normal text-primary" style="transform:scale(0)">12</div>
+                <div class="mt-1 text-xs font-normal text-muted-foreground">Dungeons</div>
+              </div>
+              <div class="rounded-sm border border-border bg-card p-4 transition-colors"
+                style="opacity:0;transform:translateY(20px) scale(0.95)">
+                <div class="text-2xl font-normal text-primary" style="transform:scale(0)">100+</div>
+                <div class="mt-1 text-xs font-normal text-muted-foreground">Exclusive Items</div>
+              </div>
+            </div>
+          </div>
+          <div class="relative aspect-[4/3] overflow-hidden rounded-sm border border-border"
+            style="opacity:0;transform:translateX(50px) scale(0.95)"><img alt="Mine Dungeon Craft Dimensions magic portal"
+              loading="lazy" decoding="async" data-nimg="fill"
+              class="object-cover transition-transform duration-500 hover:scale-110"
+              style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
+              src="images/feature-portals.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-background/50 to-transparent"></div>
+          </div>
+        </div>
+      </div>
+      <div class="absolute left-0 right-0 w-full overflow-hidden leading-none bottom-0 wave-animated"><svg
+          class="relative block w-full h-[60px] md:h-[80px] wave-fill"
+          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path
+            d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+            opacity=".25"></path>
+          <path
+            d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+            opacity=".5"></path>
+          <path
+            d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z">
+          </path>
+        </svg></div>
+    </section>
+    <section id="features" class="relative py-24 pb-32 md:py-32 md:pb-40">
+      <div class="absolute inset-0 bg-secondary/30"></div>
+      <div class="relative mx-auto max-w-7xl px-6">
+        <div class="mx-auto max-w-2xl text-center" style="opacity:0;transform:translateY(30px)"><span
+            class="text-xs font-normal uppercase tracking-widest text-primary">Features</span>
+          <h2
+            class="font-minecraft mt-3 text-balance text-3xl font-normal uppercase tracking-tight text-foreground md:text-5xl">
+            Highlights</h2>
+          <p class="mt-4 text-pretty text-muted-foreground">Content focused on adventure and exploration, designed for
+            players who seek epic endgame experiences.</p>
+        </div>
+        <div class="mt-16 grid gap-6 md:grid-cols-2">
+          <div
+            class="group relative overflow-hidden rounded-sm border border-border bg-card transition-colors hover:border-primary/40"
+            style="opacity:0;transform:translateY(40px)">
+            <div class="relative aspect-video overflow-hidden"><img alt="New Explorable Dimension" loading="lazy"
+                decoding="async" data-nimg="fill"
+                class="object-cover transition-transform duration-700 group-hover:scale-110"
+                style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
+                src="images/feature-portals.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent"></div>
+            </div>
+            <div class="relative px-6 pb-6">
+              <div
+                class="-mt-8 mb-4 flex size-14 items-center justify-center rounded-sm border border-border bg-card shadow-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-compass size-6 text-primary" aria-hidden="true">
+                  <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z">
+                  </path>
+                  <circle cx="12" cy="12" r="10"></circle>
+                </svg></div>
+              <h3 class="text-lg font-normal text-foreground">New Explorable Dimension</h3>
+              <p class="mt-2 text-sm leading-relaxed text-muted-foreground">A vast and completely new world to explore,
+                with unique biomes, ancient structures and secrets hidden in every corner.</p>
+            </div>
+          </div>
+          <div
+            class="group relative overflow-hidden rounded-sm border border-border bg-card transition-colors hover:border-primary/40"
+            style="opacity:0;transform:translateY(40px)">
+            <div class="relative aspect-video overflow-hidden"><img alt="Magic Portals" loading="lazy" decoding="async"
+                data-nimg="fill" class="object-cover transition-transform duration-700 group-hover:scale-110"
+                style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
+                src="images/feature-dungeons.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent"></div>
+            </div>
+            <div class="relative px-6 pb-6">
+              <div
+                class="-mt-8 mb-4 flex size-14 items-center justify-center rounded-sm border border-border bg-card shadow-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-map size-6 text-primary" aria-hidden="true">
+                  <path
+                    d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z">
+                  </path>
+                  <path d="M15 5.764v15"></path>
+                  <path d="M9 3.236v15"></path>
+                </svg></div>
+              <h3 class="text-lg font-normal text-foreground">Magic Portals</h3>
+              <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Magic portals are the heart of progression.
+                Discover, activate and travel between forgotten realms connected by arcane energy.</p>
+            </div>
+          </div>
+          <div
+            class="group relative overflow-hidden rounded-sm border border-border bg-card transition-colors hover:border-primary/40"
+            style="opacity:0;transform:translateY(40px)">
+            <div class="relative aspect-video overflow-hidden"><img alt="Challenging Dungeons" loading="lazy"
+                decoding="async" data-nimg="fill"
+                class="object-cover transition-transform duration-700 group-hover:scale-110"
+                style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
+                src="images/feature-creatures.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent"></div>
+            </div>
+            <div class="relative px-6 pb-6">
+              <div
+                class="-mt-8 mb-4 flex size-14 items-center justify-center rounded-sm border border-border bg-card shadow-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-swords size-6 text-primary" aria-hidden="true">
+                  <polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"></polyline>
+                  <line x1="13" x2="19" y1="19" y2="13"></line>
+                  <line x1="16" x2="20" y1="16" y2="20"></line>
+                  <line x1="19" x2="21" y1="21" y2="19"></line>
+                  <polyline points="14.5 6.5 18 3 21 3 21 6 17.5 9.5"></polyline>
+                  <line x1="5" x2="9" y1="14" y2="18"></line>
+                  <line x1="7" x2="4" y1="17" y2="20"></line>
+                  <line x1="3" x2="5" y1="19" y2="21"></line>
+                </svg></div>
+              <h3 class="text-lg font-normal text-foreground">Challenging Dungeons</h3>
+              <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Face dungeons filled with traps, powerful
+                mobs and epic bosses. Each one offers exclusive loot and rare rewards.</p>
+            </div>
+          </div>
+          <div
+            class="group relative overflow-hidden rounded-sm border border-border bg-card transition-colors hover:border-primary/40"
+            style="opacity:0;transform:translateY(40px)">
+            <div class="relative aspect-video overflow-hidden"><img alt="Exclusive Loot" loading="lazy" decoding="async"
+                data-nimg="fill" class="object-cover transition-transform duration-700 group-hover:scale-110"
+                style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
+                src="images/feature-loot.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent"></div>
+            </div>
+            <div class="relative px-6 pb-6">
+              <div
+                class="-mt-8 mb-4 flex size-14 items-center justify-center rounded-sm border border-border bg-card shadow-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-gem size-6 text-primary" aria-hidden="true">
+                  <path d="M10.5 3 8 9l4 13 4-13-2.5-6"></path>
+                  <path
+                    d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z">
+                  </path>
+                  <path d="M2 9h20"></path>
+                </svg></div>
+              <h3 class="text-lg font-normal text-foreground">Exclusive Loot</h3>
+              <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Enchanted weapons, legendary armor and
+                unique magical items. Collect treasures that transform your gaming experience.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="absolute left-0 right-0 w-full overflow-hidden leading-none bottom-0 wave-animated"><svg
+          class="relative block w-full h-[60px] md:h-[80px] wave-fill"
+          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path
+            d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+            opacity=".25"></path>
+          <path
+            d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+            opacity=".5"></path>
+          <path
+            d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z">
+          </path>
+        </svg></div>
+    </section>
+    <section id="update" class="relative py-24 pb-32 md:py-32 md:pb-40">
+      <div class="mx-auto max-w-7xl px-6">
+        <div
+          class="relative overflow-hidden rounded-sm border border-primary/20 bg-gradient-to-br from-primary/5 via-card to-primary/5 p-8 md:p-16"
+          style="opacity:0;transform:translateY(40px) scale(0.98)">
+          <div class="absolute -top-24 -right-24 size-48 rounded-full bg-primary/10 blur-3xl"></div>
+          <div class="absolute -bottom-24 -left-24 size-48 rounded-full bg-primary/10 blur-3xl"></div>
+          <div class="relative mx-auto max-w-3xl text-center">
+            <div
+              class="mb-6 inline-flex items-center gap-2 rounded-sm border border-primary/30 bg-primary/10 px-4 py-1.5"
+              style="opacity:0;transform:translateY(20px)">
+              <div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-rocket size-4 text-primary" aria-hidden="true">
+                  <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z">
+                  </path>
+                  <path
+                    d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z">
+                  </path>
+                  <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+                  <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+                </svg></div><span class="text-xs font-normal uppercase tracking-widest text-primary">Coming Soon</span>
+            </div>
+            <h2
+              class="font-minecraft text-balance text-3xl font-normal uppercase tracking-tight text-foreground md:text-5xl"
+              style="opacity:0;transform:translateY(20px)">Update Incoming</h2>
+            <p class="mx-auto mt-6 max-w-xl text-pretty leading-relaxed text-muted-foreground"
+              style="opacity:0;transform:translateY(20px)">Prepare your equipment, gather your allies and step through
+              the portal. Your adventure begins in Craft Dungeons Dimensions.</p>
+            <div class="mt-10 grid gap-4 sm:grid-cols-3">
+              <div class="rounded-sm border border-border bg-card/50 p-5 text-left transition-colors"
+                style="opacity:0;transform:translateY(20px)">
+                <div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-shield size-5 text-primary" aria-hidden="true">
+                    <path
+                      d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+                    </path>
+                  </svg></div>
+                <h3 class="mt-3 text-sm font-normal text-foreground">New Bosses</h3>
+                <p class="mt-1 text-xs text-muted-foreground">Brand new combat challenges</p>
+              </div>
+              <div class="rounded-sm border border-border bg-card/50 p-5 text-left transition-colors"
+                style="opacity:0;transform:translateY(20px)">
+                <div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-dungeonsles size-5 text-primary" aria-hidden="true">
+                    <path
+                      d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z">
+                    </path>
+                    <path d="M20 2v4"></path>
+                    <path d="M22 4h-4"></path>
+                    <circle cx="4" cy="20" r="2"></circle>
+                  </svg></div>
+                <h3 class="mt-3 text-sm font-normal text-foreground">New Enchantments</h3>
+                <p class="mt-1 text-xs text-muted-foreground">Exclusive magical powers</p>
+              </div>
+              <div class="rounded-sm border border-border bg-card/50 p-5 text-left transition-colors"
+                style="opacity:0;transform:translateY(20px)">
+                <div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-users size-5 text-primary" aria-hidden="true">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                    <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                  </svg></div>
+                <h3 class="mt-3 text-sm font-normal text-foreground">Multiplayer</h3>
+                <p class="mt-1 text-xs text-muted-foreground">Play with your friends</p>
+              </div>
+            </div>
+            <div class="mt-10 inline-block" tabindex="0" style="opacity:0;transform:translateY(20px)"><a
+                class="cursor-pointer inline-flex items-center justify-center rounded-sm bg-primary px-8 py-3.5 text-sm font-normal uppercase tracking-wide text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-[0_0_24px_rgba(59,133,38,0.3)]"
+                href="#download">Stay Updated</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="absolute left-0 right-0 w-full overflow-hidden leading-none bottom-0 wave-animated"><svg
+          class="relative block w-full h-[60px] md:h-[80px] wave-fill"
+          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path
+            d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+            opacity=".25"></path>
+          <path
+            d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+            opacity=".5"></path>
+          <path
+            d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z">
+          </path>
+        </svg></div>
+    </section>
+    <section id="installation" class="relative py-24 md:py-32">
+      <div class="absolute inset-0 bg-secondary/20"></div>
+      <div class="relative mx-auto max-w-7xl px-6">
+        <div class="mx-auto max-w-2xl text-center" style="opacity:0;transform:translateY(30px)"><span
+            class="text-xs font-normal uppercase tracking-widest text-primary">Getting Started</span>
+          <h2
+            class="font-minecraft mt-3 text-balance text-3xl font-normal uppercase tracking-tight text-foreground md:text-5xl">
+            Installation Guide</h2>
+          <p class="mt-4 text-pretty text-muted-foreground">Follow these simple steps to start your adventure in
+            Craft Dungeons Dimensions.</p>
+        </div>
+        <div class="mx-auto mt-16 max-w-4xl">
+          <div class="relative">
+            <div
+              class="absolute left-8 top-0 hidden h-full w-0.5 bg-gradient-to-b from-primary via-primary/50 to-transparent md:block">
+            </div>
+            <div class="space-y-8">
+              <div class="relative flex gap-6" style="opacity:0;transform:translateX(-30px)">
+                <div
+                  class="relative z-10 flex size-16 shrink-0 items-center justify-center rounded-sm border border-primary/30 bg-card">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-download size-6 text-primary" aria-hidden="true">
+                    <path d="M12 15V3"></path>
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <path d="m7 10 5 5 5-5"></path>
+                  </svg><span
+                    class="absolute -right-2 -top-2 flex size-6 items-center justify-center rounded-full bg-primary text-xs font-normal text-primary-foreground">1</span>
+                </div>
+                <div class="flex-1 rounded-sm border border-border bg-card p-6">
+                  <h3 class="text-lg font-normal text-foreground">Install Fabric</h3>
+                  <p class="mt-2 text-sm text-muted-foreground">Install Fabric Loader for Minecraft 1.21.11, then add
+                    the matching Fabric API release to your mods folder.</p>
+                  <div class="mt-3 flex items-center gap-2 text-xs text-primary"><svg xmlns="http://www.w3.org/2000/svg"
+                      width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check-big size-3"
+                      aria-hidden="true">
+                      <path d="M21.801 10A10 10 0 1 1 17 3.335"></path>
+                      <path d="m9 11 3 3L22 4"></path>
+                    </svg><span>Select Minecraft 1.21.11 in the Fabric Installer</span></div>
+                </div>
+              </div>
+              <div class="relative flex gap-6" style="opacity:0;transform:translateX(-30px)">
+                <div
+                  class="relative z-10 flex size-16 shrink-0 items-center justify-center rounded-sm border border-primary/30 bg-card">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-folder-open size-6 text-primary" aria-hidden="true">
+                    <path
+                      d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2">
+                    </path>
+                  </svg><span
+                    class="absolute -right-2 -top-2 flex size-6 items-center justify-center rounded-full bg-primary text-xs font-normal text-primary-foreground">2</span>
+                </div>
+                <div class="flex-1 rounded-sm border border-border bg-card p-6">
+                  <h3 class="text-lg font-normal text-foreground">Locate Mods Folder</h3>
+                  <p class="mt-2 text-sm text-muted-foreground">Open Minecraft, go to Options → Resource Packs → Open
+                    Pack Folder, then navigate to the mods folder.</p>
+                  <div class="mt-3 flex items-center gap-2 text-xs text-primary"><svg xmlns="http://www.w3.org/2000/svg"
+                      width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check-big size-3"
+                      aria-hidden="true">
+                      <path d="M21.801 10A10 10 0 1 1 17 3.335"></path>
+                      <path d="m9 11 3 3L22 4"></path>
+                    </svg><span>Or press Win+R and type %appdata%\.minecraft\mods</span></div>
+                </div>
+              </div>
+              <div class="relative flex gap-6" style="opacity:0;transform:translateX(-30px)">
+                <div
+                  class="relative z-10 flex size-16 shrink-0 items-center justify-center rounded-sm border border-primary/30 bg-card">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-download size-6 text-primary" aria-hidden="true">
+                    <path d="M12 15V3"></path>
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <path d="m7 10 5 5 5-5"></path>
+                  </svg><span
+                    class="absolute -right-2 -top-2 flex size-6 items-center justify-center rounded-full bg-primary text-xs font-normal text-primary-foreground">3</span>
+                </div>
+                <div class="flex-1 rounded-sm border border-border bg-card p-6">
+                  <h3 class="text-lg font-normal text-foreground">Download the Mod</h3>
+                  <p class="mt-2 text-sm text-muted-foreground">Download Craft Dungeons Dimensions from our download
+                    section and place the .jar file in the mods folder.</p>
+                  <div class="mt-3 flex items-center gap-2 text-xs text-primary"><svg xmlns="http://www.w3.org/2000/svg"
+                      width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check-big size-3"
+                      aria-hidden="true">
+                      <path d="M21.801 10A10 10 0 1 1 17 3.335"></path>
+                      <path d="m9 11 3 3L22 4"></path>
+                    </svg><span>Don't extract the .jar file, just move it as is</span></div>
+                </div>
+              </div>
+              <div class="relative flex gap-6" style="opacity:0;transform:translateX(-30px)">
+                <div
+                  class="relative z-10 flex size-16 shrink-0 items-center justify-center rounded-sm border border-primary/30 bg-card">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-play size-6 text-primary" aria-hidden="true">
+                    <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path>
+                  </svg><span
+                    class="absolute -right-2 -top-2 flex size-6 items-center justify-center rounded-full bg-primary text-xs font-normal text-primary-foreground">4</span>
+                </div>
+                <div class="flex-1 rounded-sm border border-border bg-card p-6">
+                  <h3 class="text-lg font-normal text-foreground">Launch Minecraft</h3>
+                  <p class="mt-2 text-sm text-muted-foreground">Open the Minecraft Launcher, select the Fabric profile,
+                    and click Play!</p>
+                  <div class="mt-3 flex items-center gap-2 text-xs text-primary"><svg xmlns="http://www.w3.org/2000/svg"
+                      width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check-big size-3"
+                      aria-hidden="true">
+                      <path d="M21.801 10A10 10 0 1 1 17 3.335"></path>
+                      <path d="m9 11 3 3L22 4"></path>
+                    </svg><span>Make sure you have enough RAM allocated (4GB+ recommended)</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-12 rounded-sm border border-primary/30 bg-primary/10 p-6 text-center"
+            style="opacity:0;transform:scale(0.9)"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" class="lucide lucide-circle-check-big mx-auto size-10 text-primary"
+              aria-hidden="true">
+              <path d="M21.801 10A10 10 0 1 1 17 3.335"></path>
+              <path d="m9 11 3 3L22 4"></path>
+            </svg>
+            <h3 class="mt-4 text-lg font-normal text-foreground">You're Ready!</h3>
+            <p class="mt-2 text-sm text-muted-foreground">If you followed all steps correctly, you should see
+              Craft Dungeons Dimensions in your mod list. Join our Discord server if you need any help!</p>
+          </div>
+        </div>
+      </div>
+      <div class="absolute left-0 right-0 w-full overflow-hidden leading-none bottom-0 wave-animated"><svg
+          class="relative block w-full h-[60px] md:h-[80px] wave-fill"
+          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path
+            d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+            opacity=".25"></path>
+          <path
+            d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+            opacity=".5"></path>
+          <path
+            d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z">
+          </path>
+        </svg></div>
+    </section>
+    <section id="download" class="relative py-24 pb-32 md:py-32 md:pb-40">
+      <div class="absolute inset-0 bg-secondary/30"></div>
+      <div class="relative mx-auto max-w-7xl px-6">
+        <div class="mx-auto max-w-2xl text-center" style="opacity:0;transform:translateY(30px)"><span
+            class="text-xs font-normal uppercase tracking-widest text-primary">Download</span>
+          <h2
+            class="font-minecraft mt-3 text-balance text-3xl font-normal uppercase tracking-tight text-foreground md:text-5xl">
+            Start your adventure</h2>
+          <p class="mt-4 text-pretty text-muted-foreground">Download Craft Dungeons Dimensions and explore a new dimension
+            full of mysteries and challenges.</p>
+        </div>
+        <div class="mx-auto mt-12 max-w-2xl" style="opacity:0;transform:translateY(30px)">
+          <div class="group rounded-sm border border-border bg-card p-8 text-center transition-colors">
+            <div class="mx-auto flex size-14 items-center justify-center rounded-sm bg-primary/10"><svg
+                xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-monitor size-6 text-primary" aria-hidden="true">
+                <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+                <line x1="8" x2="16" y1="21" y2="21"></line>
+                <line x1="12" x2="12" y1="17" y2="21"></line>
+              </svg></div>
+            <h3 class="mt-5 text-lg font-normal text-foreground">Java Edition</h3>
+            <p class="mt-2 text-sm text-muted-foreground">Compatible with Minecraft Java 1.21.11</p>
+            <p class="mt-1 text-xs text-muted-foreground">Requires Fabric Loader and Fabric API</p>
+            <div class="mt-5 flex flex-wrap items-center justify-center gap-2 text-xs text-muted-foreground">
+              <span class="rounded-sm border border-primary/30 bg-primary/10 px-3 py-2">Minecraft 1.21.11</span>
+              <span class="rounded-sm border border-primary/30 bg-primary/10 px-3 py-2">Java Edition</span>
+              <span class="rounded-sm border border-primary/30 bg-primary/10 px-3 py-2">Fabric Loader</span>
+            </div>
+
+            <div class="download-options">
+              <a
+                href="download/craftdungeons-dimensions-1.21.11.jar"
+                download="craftdungeons-dimensions-1.21.11.jar"
+                class="download-option java"
+                tabindex="0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 15V3"></path>
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <path d="m7 10 5 5 5-5"></path>
+                </svg>
+                Download for Java
+              </a>
+
+              <a
+                href="./downloadcurserforge/CraftDungeonsDimensions-CurserForge-1.21.11.zip"
+                download="CraftDungeonsDimensions-CurserForge-1.21.11.zip"
+                class="download-option curseforge"
+                tabindex="0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12"></path>
+                  <path d="m8 11 4 4 4-4"></path>
+                  <path d="M5 21h14"></path>
+                </svg>
+                Import with CurseForge
+              </a>
+            </div>
+
+            <button type="button" class="curseforge-help-btn" id="open-curseforge-guide" aria-haspopup="dialog" aria-controls="curseforge-guide">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 2-3 4"></path>
+                <path d="M12 17h.01"></path>
+              </svg>
+              How to import on CurseForge
+            </button>
+          </div>
+        </div>
+        <p class="mt-8 text-center text-xs text-muted-foreground" style="opacity:0">Beta build 0.9.0 · Minecraft
+          1.21.11 · Fabric · Updated August 2026</p>
+      </div>
+      <div class="absolute left-0 right-0 w-full overflow-hidden leading-none bottom-0 wave-animated"><svg
+          class="relative block w-full h-[60px] md:h-[80px] wave-fill"
+          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path
+            d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+            opacity=".25"></path>
+          <path
+            d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+            opacity=".5"></path>
+          <path
+            d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z">
+          </path>
+        </svg></div>
+    </section>
+    <section id="faq" class="relative py-24 md:py-32">
+      <div class="relative mx-auto max-w-7xl px-6">
+        <div class="mx-auto max-w-2xl text-center" style="opacity:0;transform:translateY(30px)"><span
+            class="text-xs font-normal uppercase tracking-widest text-primary">Support</span>
+          <h2
+            class="font-minecraft mt-3 text-balance text-3xl font-normal uppercase tracking-tight text-foreground md:text-5xl">
+            Frequently Asked Questions</h2>
+          <p class="mt-4 text-pretty text-muted-foreground">Got questions? We've got answers. If you don't find what
+            you're looking for, join our Discord!</p>
+        </div>
+        <div class="mx-auto mt-12 max-w-3xl">
+          <div class="rounded-sm border border-border bg-card p-6 md:p-8" style="opacity:0">
+            <div class="mb-6 flex items-center gap-3 border-b border-border pb-6">
+              <div class="flex size-10 items-center justify-center rounded-sm bg-primary/10"><svg
+                  xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-circle-question-mark size-5 text-primary" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                  <path d="M12 17h.01"></path>
+                </svg></div>
+              <div>
+                <h3 class="text-sm font-normal text-foreground">Help Center</h3>
+                <p class="text-xs text-muted-foreground">Click on a question to see the answer</p>
+              </div>
+            </div>
+            <div class="border-b border-border" style="opacity:0;transform:translateY(20px)"><button
+                class="flex w-full items-center justify-between py-5 text-left cursor-pointer"><span
+                  class="text-sm font-normal text-foreground pr-4">Is the mod compatible with other mods?</span>
+                <div class="shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-chevron-down size-5 text-muted-foreground" aria-hidden="true">
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg></div>
+              </button>
+              <div class="overflow-hidden" style="height:0px;opacity:0">
+                <p class="pb-5 text-sm text-muted-foreground">Yes! Craft Dungeons Dimensions is designed to be compatible
+                  with most popular mods. However, we recommend testing with a small mod list first. If you find any
+                  incompatibilities, please report them on our Discord server.</p>
+              </div>
+            </div>
+            <div class="border-b border-border" style="opacity:0;transform:translateY(20px)"><button
+                class="flex w-full items-center justify-between py-5 text-left cursor-pointer"><span
+                  class="text-sm font-normal text-foreground pr-4">What version of Minecraft does this mod
+                  support?</span>
+                <div class="shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-chevron-down size-5 text-muted-foreground" aria-hidden="true">
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg></div>
+              </button></div>
+            <div class="border-b border-border" style="opacity:0;transform:translateY(20px)"><button
+                class="flex w-full items-center justify-between py-5 text-left cursor-pointer"><span
+                  class="text-sm font-normal text-foreground pr-4">How much RAM do I need to run this mod?</span>
+                <div class="shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-chevron-down size-5 text-muted-foreground" aria-hidden="true">
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg></div>
+              </button></div>
+            <div class="border-b border-border" style="opacity:0;transform:translateY(20px)"><button
+                class="flex w-full items-center justify-between py-5 text-left cursor-pointer"><span
+                  class="text-sm font-normal text-foreground pr-4">Can I use this mod on a server?</span>
+                <div class="shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-chevron-down size-5 text-muted-foreground" aria-hidden="true">
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg></div>
+              </button></div>
+            <div class="border-b border-border" style="opacity:0;transform:translateY(20px)"><button
+                class="flex w-full items-center justify-between py-5 text-left cursor-pointer"><span
+                  class="text-sm font-normal text-foreground pr-4">Is Optifine compatible with this mod?</span>
+                <div class="shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-chevron-down size-5 text-muted-foreground" aria-hidden="true">
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg></div>
+              </button></div>
+            <div class="border-b border-border" style="opacity:0;transform:translateY(20px)"><button
+                class="flex w-full items-center justify-between py-5 text-left cursor-pointer"><span
+                  class="text-sm font-normal text-foreground pr-4">The mod isn't showing up in my mod list. What should
+                  I do?</span>
+                <div class="shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-chevron-down size-5 text-muted-foreground" aria-hidden="true">
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg></div>
+              </button></div>
+          </div>
+        </div>
+      </div>
+      <div class="absolute left-0 right-0 w-full overflow-hidden leading-none bottom-0 wave-animated"><svg
+          class="relative block w-full h-[60px] md:h-[80px] wave-fill"
+          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path
+            d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+            opacity=".25"></path>
+          <path
+            d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+            opacity=".5"></path>
+          <path
+            d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z">
+          </path>
+        </svg></div>
+    </section>
+  </main>
+  <div id="curseforge-guide" class="curseforge-modal" role="dialog" aria-modal="true" aria-labelledby="curseforge-guide-title" aria-hidden="true">
+    <div class="curseforge-modal-card">
+      <div class="curseforge-modal-header">
+        <div class="curseforge-modal-title">
+          <div class="curseforge-modal-title-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 15V3"></path>
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <path d="m7 10 5 5 5-5"></path>
+            </svg>
+          </div>
+          <div>
+            <p class="curseforge-modal-kicker">CurseForge App</p>
+            <h2 id="curseforge-guide-title" class="curseforge-modal-heading">How to import the modpack</h2>
+          </div>
+        </div>
+        <button type="button" class="curseforge-modal-close" id="close-curseforge-guide" aria-label="Close">×</button>
+      </div>
+
+      <div class="curseforge-step">
+        <div class="curseforge-step-number">1</div>
+        <div>
+          <h4>Download the CurseForge file</h4>
+          <p>Click <span class="accent">Import with CurseForge</span> and save the <code>.zip</code> file anywhere on your computer.</p>
+        </div>
+      </div>
+
+      <div class="curseforge-step">
+        <div class="curseforge-step-number">2</div>
+        <div>
+          <h4>Open the CurseForge App</h4>
+          <p>If you don't have it, download it free at <span class="accent">curseforge.com/download</span>. Open the app and select <strong>Minecraft</strong>.</p>
+        </div>
+      </div>
+
+      <div class="curseforge-step">
+        <div class="curseforge-step-number">3</div>
+        <div>
+          <h4>Click "Create Custom Profile"</h4>
+          <p>On the My Modpacks page, click the button <strong>Create Custom Profile</strong> at the top right.</p>
+        </div>
+      </div>
+
+      <div class="curseforge-step">
+        <div class="curseforge-step-number">4</div>
+        <div>
+          <h4>Import a previously created profile</h4>
+          <p>In the window that opens, click <strong>Import a previously created profile</strong> and select the <code>CraftDungeonsDimensions-CurserForge-1.21.11</code> file you downloaded.</p>
+        </div>
+      </div>
+
+      <div class="curseforge-step">
+        <div class="curseforge-step-number">5</div>
+        <div>
+          <h4>Wait for installation</h4>
+          <p>CurseForge will automatically download and install all required mods. This may take a few minutes depending on your connection.</p>
+        </div>
+      </div>
+
+      <div class="curseforge-step">
+        <div class="curseforge-step-number">6</div>
+        <div>
+          <h4>Play!</h4>
+          <p>Click <strong>Play</strong> on the Craftdungeons profile. Minecraft will launch with everything ready.</p>
+        </div>
+      </div>
+
+      <div class="curseforge-modal-actions">
+        <button type="button" class="curseforge-close-btn" id="close-curseforge-guide-bottom">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="border-t border-border bg-transparent">
+    <div class="mx-auto max-w-7xl px-6 py-12">
+      <div class="flex flex-col items-center justify-between gap-6 md:flex-row"
+        style="opacity:0;transform:translateY(20px)">
+        <div class="flex items-center"><a href="#"><img alt="Craft Dungeons Dimensions" loading="lazy" width="120"
+            height="32" decoding="async" data-nimg="1" class="h-8 w-auto" style="color:transparent"
+              src="images/U7JgMY6HyolZ.png"></a></div>
+        <nav class="flex flex-wrap items-center justify-center gap-6">
+          <div style="opacity:0;transform:translateY(10px)"><a
+              class="text-sm text-muted-foreground transition-colors hover:text-primary" href="#features">Features</a>
+          </div>
+          <div style="opacity:0;transform:translateY(10px)"><a
+              class="text-sm text-muted-foreground transition-colors hover:text-primary" href="#about">About</a></div>
+          <div style="opacity:0;transform:translateY(10px)"><a
+              class="text-sm text-muted-foreground transition-colors hover:text-primary" href="#update">Updates</a>
+          </div>
+          <div style="opacity:0;transform:translateY(10px)"><a
+              class="text-sm text-muted-foreground transition-colors hover:text-primary" href="#download">Download</a>
+          </div>
+        </nav>
+      </div>
+      <div class="mt-8 border-t border-border pt-8 text-center" style="opacity:0">
+        <p class="text-xs text-muted-foreground">Craft Dungeons Dimensions is not an official Minecraft product and is not
+          approved by or associated with Mojang Studios.</p>
+        <p class="mt-2 text-xs text-muted-foreground">© 2026 Craft Dungeons Studios. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      const modal = document.getElementById('curseforge-guide');
+      const openButton = document.getElementById('open-curseforge-guide');
+      const closeButton = document.getElementById('close-curseforge-guide');
+      const closeBottomButton = document.getElementById('close-curseforge-guide-bottom');
+      if (!modal || !openButton) return;
+
+      let lastFocusedElement = null;
+
+      function openGuide() {
+        lastFocusedElement = document.activeElement;
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('curseforge-modal-open');
+        closeButton && closeButton.focus();
+      }
+
+      function closeGuide() {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('curseforge-modal-open');
+        if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') lastFocusedElement.focus();
+      }
+
+      openButton.addEventListener('click', openGuide);
+      closeButton && closeButton.addEventListener('click', closeGuide);
+      closeBottomButton && closeBottomButton.addEventListener('click', closeGuide);
+
+      modal.addEventListener('click', function (event) {
+        if (event.target === modal) closeGuide();
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && modal.classList.contains('is-open')) closeGuide();
+      });
+    })();
+  </script>
+  <script src="js/fix.js"></script>
+</body>
+
+</html>
